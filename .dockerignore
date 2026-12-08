@@ -1,0 +1,7 @@
+# Solo hacen falta go.mod y main.go para construir la imagen
+.git
+.gitignore
+.dockerignore
+Dockerfile
+*.md
+capturas/
