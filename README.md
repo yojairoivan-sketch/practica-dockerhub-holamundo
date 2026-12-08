@@ -4,6 +4,8 @@ Aplicación web "Hola Mundo" en **Go**, empaquetada con un `Dockerfile` y public
 
 **Imagen en Docker Hub:** https://hub.docker.com/r/yojairo/hola-mundo-go
 
+**Código fuente:** https://github.com/yojairoivan-sketch/practica-dockerhub-holamundo
+
 ## Objetivo
 
 Recorrer el ciclo completo: escribir la app → construir la imagen con Docker → probarla en local → subirla a un registro público (Docker Hub) → descargarla y ejecutarla desde cualquier máquina.
